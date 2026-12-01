@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "question": "Which bin does a clean aluminum can belong in?",
+    "options": [
+      "Organic",
+      "Metal",
+      "Glass",
+      "E-Waste"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "What should you do with a used lithium battery?",
+    "options": [
+      "Throw it in general waste",
+      "Burn it",
+      "Take it to a battery collection point",
+      "Bury it in the garden"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Which material can be recycled again and again without losing quality?",
+    "options": [
+      "Glass",
+      "Styrofoam",
+      "Plastic bags",
+      "Greasy paper"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": 4,
+    "question": "Why is a greasy pizza box usually not recyclable?",
+    "options": [
+      "It is too heavy",
+      "Grease contaminates the paper fibers",
+      "Cardboard cannot be recycled",
+      "It has a logo"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "Food scraps in landfill mainly produce which greenhouse gas?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Methane",
+      "Helium"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": 6,
+    "question": "What is the best first step before recycling a plastic bottle?",
+    "options": [
+      "Paint it",
+      "Empty and rinse it",
+      "Burn the label",
+      "Fill it with soil"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Which of these is an example of e-waste?",
+    "options": [
+      "Banana peel",
+      "Old smartphone",
+      "Newspaper",
+      "Glass jar"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": 8,
+    "question": "Which action reduces waste the most?",
+    "options": [
+      "Recycling more",
+      "Reusing and reducing consumption",
+      "Burning waste",
+      "Buying more packaged goods"
+    ],
+    "answerIndex": 1
+  }
+]

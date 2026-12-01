@@ -1,0 +1,182 @@
+[
+  {
+    "id": "plastic_bottle",
+    "name": "PET Plastic Bottle",
+    "category": "Plastic",
+    "icon": "waterbottle",
+    "recyclable": true,
+    "disposal": "Empty, rinse and crush the bottle. Keep the cap on and place it in the plastic recycling bin.",
+    "recycling": "PET (code 1) is one of the most widely recycled plastics. It is shredded, washed and turned into fibers, containers or new bottles.",
+    "impact": "Plastic bottles can take hundreds of years to break down. Recycling saves oil and reduces ocean pollution."
+  },
+  {
+    "id": "plastic_bag",
+    "name": "Plastic Bag",
+    "category": "Plastic",
+    "icon": "bag",
+    "recyclable": false,
+    "disposal": "Reuse as many times as possible. Do not put in curbside recycling; return to store drop-off points where available.",
+    "recycling": "Thin film plastic jams sorting machines, so it is usually collected separately from other plastics.",
+    "impact": "Plastic bags often end up as litter, harm wildlife and clog drains. Reusable bags are the best alternative."
+  },
+  {
+    "id": "styrofoam",
+    "name": "Styrofoam Packaging",
+    "category": "Plastic",
+    "icon": "shippingbox",
+    "recyclable": false,
+    "disposal": "Place in general waste unless a special foam recycling program exists nearby. Avoid single-use foam when possible.",
+    "recycling": "Expanded polystyrene is rarely accepted because it is bulky and light, making collection costly.",
+    "impact": "Foam breaks into small pieces that persist in the environment and are hard to clean up."
+  },
+  {
+    "id": "newspaper",
+    "name": "Newspaper",
+    "category": "Paper",
+    "icon": "newspaper",
+    "recyclable": true,
+    "disposal": "Keep dry and clean. Bundle and place in the paper recycling bin.",
+    "recycling": "Paper fibers can be recycled several times into new newspaper, tissue or cardboard.",
+    "impact": "Recycling paper reduces the number of trees cut and uses less energy and water than making paper from raw wood."
+  },
+  {
+    "id": "cardboard",
+    "name": "Cardboard Box",
+    "category": "Paper",
+    "icon": "shippingbox",
+    "recyclable": true,
+    "disposal": "Remove tape and labels, flatten the box and keep it dry before recycling.",
+    "recycling": "Cardboard is pulped and reused to make new boxes and packaging.",
+    "impact": "Flattening saves space in collection, and recycling cardboard reduces landfill volume."
+  },
+  {
+    "id": "greasy_paper",
+    "name": "Greasy Pizza Box / Food Paper",
+    "category": "Paper",
+    "icon": "doc.text",
+    "recyclable": false,
+    "disposal": "Tear off clean parts for recycling. Greasy or food-soaked parts go to compost or general waste.",
+    "recycling": "Oil and food residue contaminate paper fibers, so soiled paper cannot be recycled normally.",
+    "impact": "Contamination can ruin a whole batch of recyclable paper, so separating clean from dirty matters."
+  },
+  {
+    "id": "glass_bottle",
+    "name": "Glass Bottle",
+    "category": "Glass",
+    "icon": "wineglass",
+    "recyclable": true,
+    "disposal": "Empty and rinse. Remove lids and place in the glass bin. Sort by color if required locally.",
+    "recycling": "Glass can be recycled again and again without losing quality. It is melted and formed into new bottles and jars.",
+    "impact": "Using recycled glass lowers furnace energy use and reduces the need for raw sand and minerals."
+  },
+  {
+    "id": "glass_jar",
+    "name": "Glass Jar",
+    "category": "Glass",
+    "icon": "cup.and.saucer",
+    "recyclable": true,
+    "disposal": "Rinse out food residue, remove the metal lid (recycle it separately) and place the jar in the glass bin.",
+    "recycling": "Jars are crushed into cullet and remelted into new glass products.",
+    "impact": "Reusing jars for storage is even better than recycling, since it avoids processing entirely."
+  },
+  {
+    "id": "broken_glass",
+    "name": "Broken Glass / Window Glass",
+    "category": "Glass",
+    "icon": "exclamationmark.triangle",
+    "recyclable": false,
+    "disposal": "Wrap in thick paper or cardboard, label it as broken glass and put it in general waste. Do not mix with bottle recycling.",
+    "recycling": "Window glass and drinking glasses have a different composition from bottles and can spoil recycling batches.",
+    "impact": "Wrapping broken glass protects waste collectors from injury."
+  },
+  {
+    "id": "aluminum_can",
+    "name": "Aluminum Can",
+    "category": "Metal",
+    "icon": "cylinder",
+    "recyclable": true,
+    "disposal": "Empty and rinse. You can crush it to save space and place it in the metal bin.",
+    "recycling": "Aluminum can be recycled endlessly. A recycled can may be back on the shelf within weeks.",
+    "impact": "Recycling aluminum uses far less energy (up to about 95% less) than producing it from raw ore."
+  },
+  {
+    "id": "tin_can",
+    "name": "Steel / Tin Can",
+    "category": "Metal",
+    "icon": "cylinder.fill",
+    "recyclable": true,
+    "disposal": "Empty, rinse and place in the metal recycling bin. Labels can usually stay on.",
+    "recycling": "Steel is magnetically separated and melted down to make new steel products.",
+    "impact": "Recycling steel saves iron ore and energy and reduces mining damage."
+  },
+  {
+    "id": "aluminum_foil",
+    "name": "Aluminum Foil",
+    "category": "Metal",
+    "icon": "square.stack",
+    "recyclable": true,
+    "disposal": "Clean off food residue, then ball it up into a fist-sized piece so it can be sorted. Heavily soiled foil goes to general waste.",
+    "recycling": "Clean foil is melted and reused like other aluminum.",
+    "impact": "Small loose pieces get lost in sorting, so combining them into a ball helps them be recycled."
+  },
+  {
+    "id": "food_scraps",
+    "name": "Food Scraps",
+    "category": "Organic",
+    "icon": "carrot",
+    "recyclable": true,
+    "disposal": "Put in a compost bin or green bin. Avoid putting meat and dairy in home compost unless it is designed for them.",
+    "recycling": "Organic waste breaks down into compost, which enriches soil, or into biogas in digesters.",
+    "impact": "Food in landfill produces methane, a strong greenhouse gas. Composting avoids this."
+  },
+  {
+    "id": "garden_waste",
+    "name": "Garden Waste / Leaves",
+    "category": "Organic",
+    "icon": "leaf",
+    "recyclable": true,
+    "disposal": "Collect leaves and trimmings for composting or mulching. Avoid burning them.",
+    "recycling": "Garden waste turns into mulch and compost within weeks to months.",
+    "impact": "Composting returns nutrients to the soil and reduces the need for chemical fertilizer."
+  },
+  {
+    "id": "fruit_peels",
+    "name": "Fruit and Vegetable Peels",
+    "category": "Organic",
+    "icon": "leaf.fill",
+    "recyclable": true,
+    "disposal": "Add to compost or feed to animals where suitable. Keep them separate from plastic and general waste.",
+    "recycling": "Peels decompose quickly and are ideal for home composting.",
+    "impact": "Keeping peels out of mixed waste reduces smell, pests and landfill methane."
+  },
+  {
+    "id": "old_phone",
+    "name": "Old Smartphone",
+    "category": "E-Waste",
+    "icon": "iphone",
+    "recyclable": true,
+    "disposal": "Back up and erase your data, then hand it to an e-waste collection point, retailer take-back or repair shop. Never put in general waste.",
+    "recycling": "Phones contain metals like copper, gold and silver that can be recovered and reused.",
+    "impact": "E-waste can leak harmful substances if landfilled, and recovery reduces the need for new mining."
+  },
+  {
+    "id": "batteries",
+    "name": "Used Batteries",
+    "category": "E-Waste",
+    "icon": "battery.100",
+    "recyclable": true,
+    "disposal": "Tape the terminals of lithium batteries, store them in a dry container and drop them at a battery collection point. Never throw in general waste or fire.",
+    "recycling": "Batteries are processed to recover metals such as lithium, cobalt, nickel and zinc.",
+    "impact": "Batteries can leak toxic chemicals and lithium batteries can cause fires in garbage trucks and landfills."
+  },
+  {
+    "id": "laptop",
+    "name": "Old Laptop / Computer",
+    "category": "E-Waste",
+    "icon": "laptopcomputer",
+    "recyclable": true,
+    "disposal": "Wipe your data, then donate it if it still works or give it to a certified e-waste recycler.",
+    "recycling": "Components such as circuit boards, metals and screens are separated and recovered by specialist recyclers.",
+    "impact": "Reusing or donating a working laptop extends its life and avoids the large footprint of manufacturing a new one."
+  }
+]
